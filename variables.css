@@ -1,0 +1,37 @@
+/* ============================================================
+   DESIGN TOKENS
+   BUG FIX 1 & 2: accent colors updated to Groq orange theme
+   ============================================================ */
+:root {
+  --bg:        #080c10;
+  --bg2:       #0e1318;
+  --bg3:       #151c24;
+  --bg4:       #1e2730;
+
+  --border:    rgba(255, 255, 255, 0.06);
+  --border2:   rgba(255, 255, 255, 0.11);
+
+  /* FIX: Groq orange palette instead of blue */
+  --accent:    #ff6b35;
+  --accent2:   #ffa040;
+  --accent3:   #00e676;
+
+  --green:     #00e676;
+  --amber:     #ffca28;
+  --red:       #ef5350;
+  --purple:    #ce93d8;
+  --blue:      #4fc3f7;
+
+  --text:      #e8f0fe;
+  --text2:     #90a4b8;
+  --text3:     #4a5a6a;
+
+  --font-display: 'Syne', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+
+  --radius:    16px;
+  --radius-sm: 10px;
+  --radius-xs: 6px;
+
+  --ease: 0.2s ease;
+}
